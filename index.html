@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Bonne FranKET - Banquets conviviaux en Belgique</title>
+  <meta name="description" content="La Bonne FranKET, des grandes tablées festives en Belgique où les inconnus deviennent des copains. Repas généreux, rencontres, musique et ambiance chaleureuse." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fff3dc;
+      --butter: #ffd86b;
+      --tomato: #d9472f;
+      --wine: #6e1f1f;
+      --olive: #5d6b35;
+      --ink: #271b13;
+      --brown: #8b4b24;
+    }
+
+    * { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(255,216,107,0.28), transparent 32rem),
+        linear-gradient(180deg, #fff7e8 0%, #fff1d5 42%, #f8dfb8 100%);
+      color: var(--ink);
+    }
+
+    h1, h2, h3, .serif { font-family: 'Fraunces', serif; }
+
+    .grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .15;
+      z-index: 1;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.35'/%3E%3C/svg%3E");
+    }
+
+    .ket-shadow { box-shadow: 0 18px 50px rgba(73, 35, 16, .18); }
+
+    .marquee {
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 28s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .checkered {
+      background-image:
+        linear-gradient(45deg, rgba(217,71,47,.12) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(217,71,47,.12) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(217,71,47,.12) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(217,71,47,.12) 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0px;
+    }
+
+    .badge-rough {
+      transform: rotate(-2deg);
+      border-radius: 999px 40px 999px 40px;
+    }
+  </style>
+</head>
+<body class="selection:bg-[#d9472f] selection:text-white">
+  <div class="grain"></div>
+
+  <header class="relative z-10 px-5 md:px-10 py-5">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
+      <a href="#top" class="flex items-center gap-3 sm:gap-4 shrink-0">
+
+  <div class="leading-none block">
+
+    <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
+       style="font-family: 'Shadows Into Light', cursive;">
+      La bonne
+    </p>
+
+    <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]"
+       style="font-family: 'Inter', sans-serif;">
+      FRANKET
+    </p>
+
+    <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
+      Tablées festives
+    </p>
+
+  </div>  
+
+</a>
+
+
+</a>
+
+      <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
+        <a href="#concept" class="hover:text-[#d9472f]">Concept</a>
+        <a href="#experience" class="hover:text-[#d9472f]">Expérience</a>
+        <a href="#editions" class="hover:text-[#d9472f]">Éditions</a>
+        <a href="#contact" class="hover:text-[#d9472f]">Contact</a>
+      </div>
+
+      <a href="#contact" class="rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">Réserver</a>
+    </nav>
+  </header>
+
+  <main id="top" class="relative z-10">
+    <section class="px-5 md:px-10 pt-8 md:pt-16 pb-16">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-[1.08fr_.92fr] gap-10 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-white/70 border border-[#e6cda4] rounded-full px-4 py-2 mb-7 ket-shadow">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#d9472f]"></span>
+            <span class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.18em] text-[#6e1f1f]">Première édition en Belgique</span>
+          </div>
+
+          <h1 class="text-5xl sm:text-6xl lg:text-8xl font-black leading-[0.92] tracking-[-0.05em] text-[#271b13]">
+            Des grandes tablées où les inconnus deviennent des copains.
+          </h1>
+
+          <p class="mt-7 text-lg md:text-xl leading-relaxed max-w-2xl text-[#52331f]">
+            La Bonne FranKET, c’est un banquet festif et généreux imaginé en Belgique : de longues tables, des plats à partager, du vin, de la musique, des rires et cette sensation simple d’être invité chez des amis.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a href="#concept" class="rounded-full bg-[#271b13] text-white px-7 py-4 font-extrabold uppercase tracking-[0.14em] text-sm text-center hover:bg-[#6e1f1f] transition">Découvrir le concept</a>
+            <a href="#contact" class="rounded-full bg-white/70 border-2 border-[#271b13] px-7 py-4 font-extrabold uppercase tracking-[0.14em] text-sm text-center hover:bg-[#ffd86b] transition">Être prévenu</a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -top-5 -right-2 z-20 bg-[#ffd86b] text-[#6e1f1f] px-5 py-3 font-extrabold uppercase tracking-[0.14em] badge-rough ket-shadow">À la bonne franKET</div>
+          <div class="rounded-[2.5rem] overflow-hidden ket-shadow border-8 border-white bg-[#f0bd70]">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80" alt="Grande tablée conviviale" class="w-full h-[430px] md:h-[590px] object-cover" />
+          </div>
+          <div class="absolute -bottom-7 -left-5 bg-white rounded-[2rem] p-4 md:p-5 ket-shadow max-w-[260px] border border-[#e6cda4]">
+            <p class="serif text-2xl font-black text-[#d9472f]">Pas un dîner classique.</p>
+            <p class="text-sm mt-1 text-[#5d3922]">Un vrai moment de vie autour de la table.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="relative z-10 bg-[#6e1f1f] text-[#fff3dc] py-3 marquee font-extrabold uppercase tracking-[0.18em] text-sm border-y-4 border-[#ffd86b]">
+      <span> Grandes tablées · Plats généreux · Rencontres spontanées · Musique · Rires · Belgique · Wallonie · Banquets festifs · Grandes tablées · Plats généreux · Rencontres spontanées · Musique · Rires · Belgique · Wallonie · Banquets festifs · </span>
+    </div>
+
+    <section id="concept" class="px-5 md:px-10 py-20">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-[.85fr_1.15fr] gap-12 items-start">
+        <div class="lg:sticky lg:top-8">
+          <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">Le concept</p>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Manger ensemble, mais surtout se rencontrer.</h2>
+          <p class="mt-6 text-lg leading-relaxed text-[#52331f]">
+            Le repas est le prétexte. La vraie expérience, c’est ce qui se passe entre deux verres, deux plats, deux éclats de rire.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <article class="bg-white/75 rounded-[2rem] p-7 ket-shadow border border-[#e6cda4]">
+            <span class="text-4xl">🍷</span>
+            <h3 class="serif text-2xl font-black mt-4">Grandes tablées</h3>
+            <p class="mt-3 text-[#5d3922] leading-relaxed">De longues tables qui mélangent les groupes, ouvrent les discussions et créent naturellement une ambiance de bande.</p>
+          </article>
+
+          <article class="bg-[#ffd86b]/70 rounded-[2rem] p-7 ket-shadow border border-[#e0ad38]">
+            <span class="text-4xl">🥘</span>
+            <h3 class="serif text-2xl font-black mt-4">Plats à partager</h3>
+            <p class="mt-3 text-[#5d3922] leading-relaxed">Des assiettes généreuses, des bouteilles qui circulent, du pain qu’on se passe. Rien de figé, tout vit.</p>
+          </article>
+
+          <article class="bg-[#d9472f] text-white rounded-[2rem] p-7 ket-shadow">
+            <span class="text-4xl">🎶</span>
+            <h3 class="serif text-2xl font-black mt-4">Ambiance festive</h3>
+            <p class="mt-3 text-white/90 leading-relaxed">Musique live, DJ chaleureux, toasts collectifs et petites animations pensées pour créer du lien, pas pour forcer l’ambiance.</p>
+          </article>
+
+          <article class="bg-white/75 rounded-[2rem] p-7 ket-shadow border border-[#e6cda4]">
+            <span class="text-4xl">🤝</span>
+            <h3 class="serif text-2xl font-black mt-4">Ouvert à tous</h3>
+            <p class="mt-3 text-[#5d3922] leading-relaxed">On peut venir seul, à deux, en famille ou en groupe. L’expérience reste accessible, populaire et inclusive.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-5 md:px-10 py-20 bg-[#271b13] text-[#fff3dc] checkered">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+        <div class="rounded-[2.5rem] overflow-hidden border-8 border-[#fff3dc] ket-shadow rotate-[-1deg]">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1200&q=80" alt="Repas festif et convivial" class="w-full h-[480px] object-cover" />
+        </div>
+
+        <div>
+          <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">Pourquoi FranKET ?</p>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">La simplicité belge, mais avec du cœur.</h2>
+          <p class="mt-6 text-lg leading-relaxed text-[#fff3dc]/85">
+            “À la bonne franquette” évoque un repas simple, vrai, sans chichi. Le “KET” donne au projet son clin d’œil belge : spontané, populaire, un peu espiègle, jamais prétentieux.
+          </p>
+          <div class="mt-8 grid sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-[#fff3dc] text-[#271b13] p-5"><strong>Simple</strong><br><span class="text-sm">mais pas banal</span></div>
+            <div class="rounded-2xl bg-[#ffd86b] text-[#271b13] p-5"><strong>Généreux</strong><br><span class="text-sm">mais pas guindé</span></div>
+            <div class="rounded-2xl bg-[#d9472f] text-white p-5"><strong>Festif</strong><br><span class="text-sm">mais humain</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="px-5 md:px-10 py-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-3xl">
+          <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">L’expérience</p>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Une soirée qui monte doucement, comme un bon repas de famille.</h2>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-5">
+          <div class="bg-white/75 rounded-[2rem] p-7 border border-[#e6cda4] ket-shadow">
+            <p class="serif text-5xl font-black text-[#d9472f]">01</p>
+            <h3 class="serif text-2xl font-black mt-4">On arrive</h3>
+            <p class="mt-3 leading-relaxed text-[#5d3922]">Accueil musical, premier verre, placement aux tables et cette petite curiosité de découvrir qui sera assis à côté.</p>
+          </div>
+
+          <div class="bg-white/75 rounded-[2rem] p-7 border border-[#e6cda4] ket-shadow">
+            <p class="serif text-5xl font-black text-[#d9472f]">02</p>
+            <h3 class="serif text-2xl font-black mt-4">On partage</h3>
+            <p class="mt-3 leading-relaxed text-[#5d3922]">Les plats arrivent au centre. Les conversations démarrent. Les verres se lèvent. La table devient vivante.</p>
+          </div>
+
+          <div class="bg-white/75 rounded-[2rem] p-7 border border-[#e6cda4] ket-shadow">
+            <p class="serif text-5xl font-black text-[#d9472f]">03</p>
+            <h3 class="serif text-2xl font-black mt-4">On reste</h3>
+            <p class="mt-3 leading-relaxed text-[#5d3922]">La musique prend plus de place, les inconnus deviennent des copains, et personne n’a vraiment envie de rentrer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="px-5 md:px-10 py-20 bg-[#fff3dc]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div class="max-w-3xl">
+            <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">Les éditions</p>
+            <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Chaque banquet aura son propre goût.</h2>
+          </div>
+          <p class="max-w-md text-[#5d3922] leading-relaxed">Même esprit, mais univers différent à chaque fois : menu, décor, musique, animations et ambiance changent selon le thème.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="rounded-[2rem] p-7 bg-[#d9472f] text-white ket-shadow min-h-[220px] flex flex-col justify-between">
+            <span class="text-4xl">🌿</span>
+            <h3 class="serif text-3xl font-black">Banquet Guinguette</h3>
+            <p class="text-white/85">Lumières chaudes, grandes tables, musique et verres qui trinquent.</p>
+          </div>
+          <div class="rounded-[2rem] p-7 bg-[#5d6b35] text-white ket-shadow min-h-[220px] flex flex-col justify-between">
+            <span class="text-4xl">🔥</span>
+            <h3 class="serif text-3xl font-black">Brasero d’été</h3>
+            <p class="text-white/85">Un banquet dehors, vivant, fumant, généreux.</p>
+          </div>
+          <div class="rounded-[2rem] p-7 bg-[#ffd86b] text-[#271b13] ket-shadow min-h-[220px] flex flex-col justify-between">
+            <span class="text-4xl">🧀</span>
+            <h3 class="serif text-3xl font-black">Grande Raclette Belge</h3>
+            <p class="text-[#5d3922]">L’édition anti-froid, anti-solitude et anti-assiette vide.</p>
+          </div>
+          <div class="rounded-[2rem] p-7 bg-[#6e1f1f] text-white ket-shadow min-h-[220px] flex flex-col justify-between">
+            <span class="text-4xl">🍇</span>
+            <h3 class="serif text-3xl font-black">Banquet des Vendanges</h3>
+            <p class="text-white/85">Une soirée autour du vin, du partage et des grandes tablées d’automne.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-5 md:px-10 py-20">
+      <div class="max-w-7xl mx-auto rounded-[3rem] bg-[#d9472f] text-white overflow-hidden ket-shadow grid lg:grid-cols-[1fr_.85fr]">
+        <div class="p-8 md:p-14">
+          <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">L’esprit</p>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Populaire dans le bon sens du terme.</h2>
+          <p class="mt-6 text-lg leading-relaxed text-white/90">
+            La Bonne FranKET ne cherche pas à faire chic pour faire chic. Elle cherche à faire vrai : un endroit où l’on mange bien, où l’on rit fort, où l’on peut venir sans connaître personne et repartir avec une tablée entière.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <span class="rounded-full bg-white text-[#d9472f] px-4 py-2 font-bold">Accessible</span>
+            <span class="rounded-full bg-white text-[#d9472f] px-4 py-2 font-bold">Généreux</span>
+            <span class="rounded-full bg-white text-[#d9472f] px-4 py-2 font-bold">Belge</span>
+            <span class="rounded-full bg-white text-[#d9472f] px-4 py-2 font-bold">Festif</span>
+            <span class="rounded-full bg-white text-[#d9472f] px-4 py-2 font-bold">Humain</span>
+          </div>
+        </div>
+        <div class="min-h-[360px]">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1200&q=80" alt="Ambiance chaleureuse de banquet" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="px-5 md:px-10 py-20 bg-[#271b13] text-[#fff3dc]">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="flex items-center justify-center gap-4 mb-8">
+
+  <div class="leading-none text-left">
+
+    <p class="text-[34px] md:text-[42px] text-[#ffd86b] font-normal relative top-1"
+       style="font-family: 'Shadows Into Light', cursive;">
+      La bonne
+    </p>
+
+    <p class="text-[38px] md:text-[52px] font-black tracking-[-0.06em] text-[#d9472f]"
+       style="font-family: 'Inter', sans-serif;">
+      FRANKET
+    </p>
+
+    <p class="text-[13px] md:text-[18px] uppercase tracking-[0.24em] text-[#fff3dc] mt-1">
+      Tablées festives
+    </p>
+
+    <img src="images/logo-amis.png"
+     alt="Logo amis"
+     class="w-28 md:w-36 mx-auto mt-1 object-contain">
+
+  </div>
+
+
+</div>
+        <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">Bientôt autour de la table</p>
+        <h2 class="mt-3 text-4xl md:text-7xl font-black tracking-[-0.05em] leading-[.92]">La première tablée se prépare.</h2>
+        <p class="mt-7 text-lg md:text-xl leading-relaxed text-[#fff3dc]/85">
+          Inscris-toi pour recevoir l’annonce de la première édition, le lieu, le menu et l’ouverture des réservations.
+        </p>
+
+        <form class="mt-9 grid sm:grid-cols-[1fr_auto] gap-3 max-w-2xl mx-auto" action="#" method="post">
+          <input type="email" required placeholder="Ton adresse email" class="w-full rounded-full px-6 py-4 text-[#271b13] outline-none border-4 border-transparent focus:border-[#ffd86b]" />
+          <button type="submit" class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-4 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition">Me prévenir</button>
+        </form>
+
+        <p class="mt-5 text-sm text-[#fff3dc]/60">Pas de chichi. Pas de spam. Juste les infos pour venir manger avec nous.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 bg-[#1b120c] text-[#fff3dc]/70 px-5 md:px-10 py-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-4 text-sm">
+      <p>© 2026 La Bonne FranKET. Des grandes tablées où les inconnus deviennent des copains.</p>
+      <p>Imaginé en Belgique, avec faim et bonne humeur.</p>
+    </div>
+  </footer>
+</body>
+</html>
