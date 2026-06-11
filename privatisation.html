@@ -27,7 +27,7 @@
     }
 
     .ket-shadow {
-      box-shadow: 0 18px 50px rgba(73,35,16,.16);
+      box-shadow: 0 18px 50px rgba(17, 12, 10, 0.16);
     }
 
     .grain {
@@ -115,7 +115,7 @@
       <a href="index.html#concept" class="py-4 hover:text-[#d9472f] transition">Concept</a>
       <a href="index.html#experience" class="py-4 hover:text-[#d9472f] transition">Expérience</a>
       <a href="editions.html" class="py-4 hover:text-[#d9472f] transition">Éditions</a>
-      <a href="privatisation.html" class="py-4 text-[#d9472f]">Privatisation</a>
+      <a href="privatisation.html" class="py-4 text-[#d9472f] hover:text-[#d9472f] transition">Privatisation</a>
       <a href="index.html#contact" class="py-4 hover:text-[#d9472f] transition">Contact</a>
     </div>
 
@@ -320,7 +320,6 @@
       <p class="mt-6 text-lg leading-relaxed text-[#5d3922]">
         La formule se construit selon votre objectif, votre budget, votre lieu, le nombre d’invités et l’ambiance souhaitée.
       </p>
-
     </div>
 
     <!-- CARTES -->
@@ -330,61 +329,46 @@
       <!-- CARTE 1 -->
 
       <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
-
         <span class="text-4xl">🍽️</span>
-
         <h3 class="serif text-2xl font-black mt-4">
           Repas & tablée
         </h3>
-
         <p class="mt-3 text-[#5d3922] leading-relaxed">
           Un format pensé autour du partage : grandes tables, plats généreux et circulation naturelle entre les invités.
         </p>
-
       </article>
 
       <!-- CARTE 2 -->
 
       <article class="bg-[#271b13] text-[#fff3dc] rounded-[2rem] p-7 ket-shadow">
-
         <span class="text-4xl">🎶</span>
-
         <h3 class="serif text-2xl font-black mt-4">
           Musique & ambiance
         </h3>
-
         <p class="mt-3 text-[#fff3dc]/85 leading-relaxed">
           DJ, ambiance sonore, moments forts et rythme de soirée adaptés au public et au type d’événement.
         </p>
-
       </article>
 
       <!-- CARTE 3 -->
 
       <article class="bg-[#d9472f] text-white rounded-[2rem] p-7 ket-shadow">
-
         <span class="text-4xl">✨</span>
-
         <h3 class="serif text-2xl font-black mt-4">
           Animations
         </h3>
-
         <p class="mt-3 text-white/90 leading-relaxed">
           Des petites interactions pensées pour créer du lien sans forcer l’ambiance.
         </p>
-
       </article>
 
       <!-- CARTE 4 -->
 
       <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
-
         <span class="text-4xl">📍</span>
-
         <h3 class="serif text-2xl font-black mt-4">
           Lieu & mise en scène
         </h3>
-
         <p class="mt-3 text-[#5d3922] leading-relaxed">
           Au Cowor-Cœur ou dans un autre lieu, l’objectif reste le même : créer une atmosphère qui marque les esprits.
         </p>
@@ -427,21 +411,140 @@
       </h2>
 
       <p class="mt-7 text-lg md:text-xl leading-relaxed text-[#fff3dc]/85 max-w-3xl mx-auto">
-        Écrivez-nous avec le type d’événement, le nombre de personnes, la période souhaitée et l’ambiance que vous imaginez. Nous reviendrons vers vous pour construire une proposition adaptée.
-      </p>
+  Écrivez-nous avec le type d’événement, le nombre de personnes, la période souhaitée et l’ambiance que vous imaginez. Nous reviendrons vers vous pour construire une proposition adaptée.
+</p>
 
-      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+<form
+  id="privatisation-form"
+  action="https://formspree.io/f/mpqeyzgr"
+  method="POST"
+  class="mt-10 max-w-2xl mx-auto bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-5 md:p-8 shadow-2xl text-left"
+>
+ <!-- Honeypot anti-spam -->
+<div class="hidden" aria-hidden="true">
+  <label>
+    Ne remplissez pas ce champ
+    <input
+      type="text"
+      name="_gotcha"
+      tabindex="-1"
+      autocomplete="off">
+  </label>
+</div>
 
-        <a href="mailto:hello@labonnefranket.be?subject=Demande%20de%20privatisation%20La%20Bonne%20FranKET"
-           class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition">
-          Envoyer une demande
-        </a>
+  <input
+    type="hidden"
+    name="_subject"
+    value="Demande de privatisation — La Bonne FranKET"
+  >
 
-        <a href="index.html"
-           class="rounded-full border-2 border-white text-white px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white hover:text-[#d9472f] transition">
-          Retour à l’accueil
-        </a>
-      </div>
+  <div class="grid md:grid-cols-2 gap-4">
+    <div>
+      <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+        Nom
+      </label>
+      <input
+        type="text"
+        name="nom"
+        required
+        placeholder="Votre nom"
+        class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f]"
+      >
+    </div>
+
+    <div>
+      <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+        Email
+      </label>
+      <input
+        type="email"
+        name="email"
+        required
+        placeholder="votre@email.com"
+        class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f]"
+      >
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-4">
+    <div>
+      <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+        Téléphone
+      </label>
+      <input
+        type="tel"
+        name="telephone"
+        required
+        inputmode="numeric"
+        pattern="^[0-9+()-]+$"
+        oninput="this.value=this.value.replace(/[^0-9+()-]/g,'')"
+        placeholder="Ex : +32475123456"
+        class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f]"
+  >
+    </div>
+
+    <div>
+      <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+        Nombre de personnes
+      </label>
+      <input
+        type="number"
+        name="nombre_personnes"
+        min="1"
+        required
+        placeholder="Ex : 80 personnes"
+        class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f]"
+      >
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+      Période ou date souhaitée
+    </label>
+    <input
+      type="text"
+      name="periode_souhaitee"
+      placeholder="Ex : septembre, un samedi soir..."
+      class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f]"
+    >
+  </div>
+
+  <div class="mt-4">
+    <label class="block text-sm font-extrabold uppercase tracking-[0.12em] mb-2">
+      Votre message
+    </label>
+    <textarea
+      name="message"
+      required
+      rows="5"
+      placeholder="Décrivez nous vos attentes..."
+      class="w-full rounded-2xl border-2 border-[#271b13]/15 px-4 py-4 bg-white outline-none focus:border-[#d9472f] resize-none"
+    ></textarea>
+  </div>
+
+  <button
+    id="privatisation-submit"
+    type="submit"
+    class="mt-6 w-full rounded-full bg-[#d9472f] text-white px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-[#271b13] transition"
+  >
+    Demander une privatisation
+  </button>
+  <div id="form-success" class="hidden mt-6 text-center">
+  <div class="bg-green-100 text-green-800 rounded-2xl p-5">
+    ✅ Merci ! Votre demande a bien été envoyée.
+    <br>
+    Nous reviendrons vers vous rapidement.
+  </div>
+  </div>
+</form>
+
+<div class="mt-8 flex justify-center">
+  <a href="index.html"
+     class="rounded-full border-2 border-white text-white px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white hover:text-[#d9472f] transition">
+    Retour à l’accueil
+  </a>
+</div>
     </div>
   </div>
 </section>
@@ -483,6 +586,62 @@
       lastScrollY = currentScrollY;
     });
   }
+</script>
+
+<script>
+const form = document.getElementById("privatisation-form");
+const submitButton = document.getElementById("privatisation-submit");
+const formSuccess = document.getElementById("form-success");
+
+form.addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  formSuccess.classList.add("hidden");
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Envoi en cours...";
+
+  const data = new FormData(form);
+
+  try {
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: data,
+      headers: {
+        "Accept": "application/json"
+      }
+    });
+
+    if (response.ok) {
+      form.reset();
+
+      formSuccess.classList.remove("hidden");
+
+      form.querySelectorAll("input, textarea, button").forEach(el => {
+        el.disabled = true;
+      });
+
+      submitButton.textContent = "Demande envoyée";
+
+      formSuccess.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+
+    } else {
+      alert("Une erreur est survenue. Merci de réessayer.");
+
+      submitButton.disabled = false;
+      submitButton.textContent = "Demander une privatisation";
+    }
+
+  } catch (error) {
+    alert("Une erreur est survenue. Merci de réessayer.");
+
+    submitButton.disabled = false;
+    submitButton.textContent = "Demander une privatisation";
+  }
+});
 </script>
 </body>
 </html>

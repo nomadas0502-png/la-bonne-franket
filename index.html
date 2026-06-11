@@ -78,7 +78,7 @@
 <body class="selection:bg-[#d9472f] selection:text-white">
   <div class="grain"></div>
 
-  <header class="sticky top-0 relative z-50 px-5 md:px-10 py-5 backdrop-blur-md bg-[#fff7e8]/90">
+  <header class="sticky top-0 z-50 px-5 md:px-10 py-5 backdrop-blur-md bg-[#fff7e8]/90">
   <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
 
     <a href="#top" class="flex items-center gap-3 sm:gap-4 shrink-0">
@@ -122,6 +122,7 @@
 
   <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-4 rounded-[2rem] bg-[#fff3dc]/95 backdrop-blur border border-[#e6cda4] p-5 ket-shadow">
   <div class="flex flex-col divide-y divide-[#e6cda4] text-sm font-extrabold uppercase tracking-[0.16em] text-[#271b13]">
+    <a href="index.html" class="py-4 text-[#d9472f]">Accueil</a>
     <a href="#concept" class="py-4 hover:text-[#d9472f] transition">Concept</a>
     <a href="#experience" class="py-4 hover:text-[#d9472f] transition">Expérience</a>
     <a href="editions.html" class="py-4 hover:text-[#d9472f] transition">Éditions</a>
@@ -132,7 +133,6 @@
      class="mt-5 flex items-center justify-center rounded-full bg-[#d9472f] text-white px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition">
     Me prévenir
   </a>
-</div>
   </div>
 </header>
 
@@ -389,12 +389,52 @@
           Les places seront limitées. Inscris-toi pour être informé·e de l’ouverture des réservations et des premières annonces autour de la soirée.
         </p>
 
-        <form class="mt-9 grid sm:grid-cols-[1fr_auto] gap-3 max-w-2xl mx-auto" action="#" method="post">
-          <input type="email" required placeholder="Ton adresse email" class="w-full rounded-full px-6 py-4 text-[#271b13] outline-none border-4 border-transparent focus:border-[#ffd86b]" />
-          <button type="submit" class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-4 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition">Me prévenir</button>
-        </form>
+  <form
+  id="franket-form"
+  class="mt-9 grid sm:grid-cols-[1fr_auto] gap-3 max-w-2xl mx-auto"
+  action="https://formspree.io/f/xvznwokl"
+  method="POST"
+>
+  <input
+    type="text"
+    name="_gotcha"
+    class="hidden"
+    tabindex="-1"
+    autocomplete="off"
+    style="display:none"
+  >
 
-        <p class="mt-5 text-sm text-[#fff3dc]/60">Pas de chichi. Pas de spam. Juste les infos pour venir manger et faire la fêteavec nous.</p>
+  <input
+    type="hidden"
+    name="_subject"
+    value="Nouvelle inscription — La Bonne FranKET"
+  >
+
+  <input
+    type="email"
+    name="email"
+    required
+    placeholder="Ton adresse email"
+    class="w-full rounded-full px-6 py-4 text-[#271b13] outline-none border-4 border-transparent focus:border-[#ffd86b]"
+  >
+
+  <button
+    type="submit"
+    class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-4 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition"
+  >
+    Me prévenir
+  </button>
+</form>
+
+<p id="form-success" class="hidden mt-7 text-[#ffd86b] font-bold">
+  Merci ! On te prévient dès que les réservations ouvrent!!!
+</p>
+
+<p id="form-error" class="hidden mt-6 text-red-300 font-bold">
+  Oups, une erreur est survenue. Réessaie dans quelques instants.
+</p>
+
+        <p class="mt-5 text-sm text-[#fff3dc]/60">Pas de chichi. Pas de spam. Juste les infos pour venir manger et faire la fête avec nous.</p>
       </div>
     </section>
   </main>
@@ -432,6 +472,41 @@
       }
 
       lastScrollY = currentScrollY;
+    });
+  }
+</script>
+<script>
+  const franketForm = document.getElementById("franket-form");
+  const formSuccess = document.getElementById("form-success");
+  const formError = document.getElementById("form-error");
+
+  if (franketForm) {
+    franketForm.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      const formData = new FormData(franketForm);
+
+      try {
+        const response = await fetch(franketForm.action, {
+          method: "POST",
+          body: formData,
+          headers: {
+            "Accept": "application/json"
+          }
+        });
+
+        if (response.ok) {
+          franketForm.reset();
+          formSuccess.classList.remove("hidden");
+          formError.classList.add("hidden");
+        } else {
+          formError.classList.remove("hidden");
+          formSuccess.classList.add("hidden");
+        }
+      } catch (error) {
+        formError.classList.remove("hidden");
+        formSuccess.classList.add("hidden");
+      }
     });
   }
 </script>
