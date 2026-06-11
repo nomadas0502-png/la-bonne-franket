@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Privatisation — La Bonne FranKET</title>
-  <meta name="description" content="Privatisez La Bonne FranKET pour une soirée d’entreprise, un anniversaire, une fête privée ou une expérience sur mesure autour de grandes tablées festives." />
+  <meta name="description" content="Privatisez La Bonne FranKET pour une soirée d’entreprise, une fête privée ou une expérience sur mesure autour de grandes tablées festives." />
 
   <script src="https://cdn.tailwindcss.com"></script>
 
@@ -38,6 +38,26 @@
       z-index: 1;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.35'/%3E%3C/svg%3E");
     }
+
+    .checkered {
+  position: relative;
+  overflow: hidden;
+}
+
+.checkered::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .06;
+  pointer-events: none;
+  background-image:
+    linear-gradient(45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(-45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #ffffff 75%),
+    linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0px;
+}
   </style>
 </head>
 
@@ -45,41 +65,66 @@
 
   <div class="grain"></div>
 
-  <header class="relative z-10 px-5 md:px-10 py-5">
-    <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
+  <header class="sticky top-0 z-50 px-5 md:px-10 py-5 backdrop-blur-md bg-[#fff7e8]/90">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
 
-      <a href="index.html" class="flex items-center gap-3 sm:gap-4 shrink-0">
-        <div class="leading-none block">
-          <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
-             style="font-family: 'Shadows Into Light', cursive;">
-            La bonne
-          </p>
+    <a href="index.html" class="flex items-center gap-3 sm:gap-4 shrink-0">
+      <div class="leading-none block">
+        <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
+           style="font-family: 'Shadows Into Light', cursive;">
+          La bonne
+        </p>
 
-          <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]">
-            FRANKET
-          </p>
+        <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]">
+          FRANKET
+        </p>
 
-          <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
-            Tablées festives
-          </p>
-        </div>
-      </a>
-
-      <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
-        <a href="index.html#concept" class="hover:text-[#d9472f] transition">Concept</a>
-        <a href="index.html#experience" class="hover:text-[#d9472f] transition">Expérience</a>
-        <a href="editions.html" class="hover:text-[#d9472f] transition">Éditions</a>
-        <a href="privatisation.html" class="text-[#d9472f]">Privatisation</a>
-        <a href="index.html#contact" class="hover:text-[#d9472f] transition">Contact</a>
+        <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
+          Tablées festives
+        </p>
       </div>
+    </a>
 
+    <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
+      <a href="index.html" class="hover:text-[#d9472f] transition">Accueil</a>
+      <a href="index.html#concept" class="hover:text-[#d9472f] transition">Concept</a>
+      <a href="index.html#experience" class="hover:text-[#d9472f] transition">Expérience</a>
+      <a href="editions.html" class="hover:text-[#d9472f] transition">Éditions</a>
+      <a href="privatisation.html" class="text-[#d9472f]">Privatisation</a>
+      <a href="index.html#contact" class="hover:text-[#d9472f] transition">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-3">
       <a href="#contact"
-         class="rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">
+         class="hidden sm:inline-flex rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">
         Demander
       </a>
 
-    </nav>
-  </header>
+      <button id="menu-toggle"
+        class="md:hidden rounded-full bg-[#d9472f] text-white w-12 h-12 flex items-center justify-center text-xl font-black ket-shadow"
+        aria-label="Ouvrir le menu">
+        ☰
+      </button>
+    </div>
+
+  </nav>
+
+  <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-4 rounded-[2rem] bg-[#fff3dc]/95 backdrop-blur border border-[#e6cda4] p-5 ket-shadow">
+    <div class="flex flex-col divide-y divide-[#e6cda4] text-sm font-extrabold uppercase tracking-[0.16em] text-[#271b13]">
+      <a href="index.html" class="py-4 hover:text-[#d9472f] transition">Accueil</a>
+      <a href="index.html#concept" class="py-4 hover:text-[#d9472f] transition">Concept</a>
+      <a href="index.html#experience" class="py-4 hover:text-[#d9472f] transition">Expérience</a>
+      <a href="editions.html" class="py-4 hover:text-[#d9472f] transition">Éditions</a>
+      <a href="privatisation.html" class="py-4 text-[#d9472f]">Privatisation</a>
+      <a href="index.html#contact" class="py-4 hover:text-[#d9472f] transition">Contact</a>
+    </div>
+
+    <a href="#contact"
+       class="mt-5 flex items-center justify-center rounded-full bg-[#d9472f] text-white px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition">
+      Demander
+    </a>
+  </div>
+</header>
 
   <main class="relative z-10">
 
@@ -98,7 +143,7 @@
           </h1>
 
           <p class="mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#5d3922]">
-            Privatisez l’expérience La Bonne FranKET pour une soirée d’entreprise, un anniversaire, une fête privée ou un événement sur mesure.
+            Privatisez l’expérience La Bonne FranKET pour une soirée d’entreprise, une fête privée ou un événement sur mesure.
           </p>
 
           <p class="mt-5 max-w-2xl text-lg leading-relaxed text-[#5d3922]">
@@ -133,7 +178,7 @@
                 Soirées privées
               </p>
               <p class="mt-1 text-2xl font-black leading-[0.95]">
-                Entreprise · Anniversaire · Groupe
+                Entreprises · Groupes · Sur mesure
               </p>
             </div>
           </div>
@@ -144,8 +189,8 @@
 
     <!-- POUR QUI -->
 
-    <section class="px-5 md:px-10 py-20 bg-[#fff3dc]">
-      <div class="max-w-7xl mx-auto">
+    <section class="px-5 md:px-10 py-20 bg-[#ffd346] checkered">
+      <div class="max-w-7xl mx-auto relative z-10">
 
         <div class="max-w-3xl">
           <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">
@@ -168,8 +213,8 @@
           </article>
 
           <article class="bg-[#ffd86b]/80 rounded-[2rem] p-7 ket-shadow border border-[#e0ad38]">
-            <span class="text-4xl">🎂</span>
-            <h3 class="serif text-2xl font-black mt-4">Anniversaire</h3>
+            <span class="text-4xl">🎉</span>
+            <h3 class="serif text-2xl font-black mt-4">Grandes célébrations</h3>
             <p class="mt-3 text-[#5d3922] leading-relaxed">
               Une grande tablée festive pour célébrer autrement, sans dîner figé ni soirée trop classique.
             </p>
@@ -201,26 +246,35 @@
       <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-6">
 
         <div class="rounded-[3rem] bg-[#271b13] text-[#fff3dc] p-8 md:p-12 ket-shadow">
-          <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
-            Format signature
-          </p>
+        <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
+        Format signature
+        </p>
 
-          <h2 class="mt-3 text-4xl md:text-5xl font-black tracking-[-0.04em] leading-[0.96]">
-            La FranKET Chantante
-          </h2>
+        <h2 class="mt-3 text-4xl md:text-5xl font-black tracking-[-0.04em] leading-[0.96]">
+          La FranKET Chantante
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed text-[#fff3dc]/85">
+          Une grande tablée où l’on mange, trinque et chante ensemble autour de chansons que tout le monde connaît.
+        </p>
+        <p class="mt-5 text-lg leading-relaxed text-[#fff3dc]/85">
+          Des chansonniers sur chaque table, des refrains repris en groupe, des animations collectives et un DJ festif pour faire monter l’ambiance jusqu’au bout de la nuit.
+        </p>
 
-          <p class="mt-6 text-lg leading-relaxed text-[#fff3dc]/85">
-            Une grande tablée où l’on mange, trinque et chante ensemble, accompagnée d’un piano, de chansonniers sur chaque table, d’animations collectives et d’un DJ festif pour prolonger la soirée.
-          </p>
-
-          <div class="mt-8 flex flex-wrap gap-3">
-            <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">🎹 Piano</span>
-            <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">🎤 Chansons</span>
-            <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">🍷 Grandes tablées</span>
-            <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">🪩 DJ festif</span>
-          </div>
-        </div>
-
+        <div class="mt-8 flex flex-wrap gap-3">
+          <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">
+            🎤 Chansons collectives
+          </span>
+          <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">
+            📖 Chansonniers
+          </span>
+          <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">
+            🍷 Grandes tablées
+          </span>
+          <span class="rounded-full bg-[#fff3dc] text-[#271b13] px-4 py-2 font-bold">
+            🪩 DJ festif
+          </span>
+      </div>
+    </div>
         <div class="rounded-[3rem] bg-[#d9472f] text-white p-8 md:p-12 ket-shadow">
           <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
             Format sur mesure
@@ -245,95 +299,152 @@
       </div>
     </section>
 
-    <!-- CE QU'ON PEUT PRENDRE EN CHARGE -->
+   <!-- CE QU'ON PEUT PRENDRE EN CHARGE -->
 
-    <section class="px-5 md:px-10 py-20 bg-[#271b13] text-[#fff3dc]">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-[.85fr_1.15fr] gap-12 items-start">
+<section class="px-5 md:px-10 py-20 bg-[#ffeeb7] text-[#271b13]">
 
-        <div class="lg:sticky lg:top-8">
-          <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
-            Ce qu’on construit avec vous
-          </p>
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-[.85fr_1.15fr] gap-12 items-start">
 
-          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.96]">
-            Une soirée clé en main, mais jamais standard.
-          </h2>
+    <!-- TEXTE GAUCHE -->
 
-          <p class="mt-6 text-lg leading-relaxed text-[#fff3dc]/85">
-            La formule se construit selon votre objectif, votre budget, votre lieu, le nombre d’invités et l’ambiance souhaitée.
-          </p>
-        </div>
+    <div class="lg:sticky lg:top-8">
 
-        <div class="grid sm:grid-cols-2 gap-5">
+      <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">
+        Ce qu’on construit avec vous
+      </p>
 
-          <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
-            <span class="text-4xl">🍽️</span>
-            <h3 class="serif text-2xl font-black mt-4">Repas & tablée</h3>
-            <p class="mt-3 text-[#5d3922] leading-relaxed">
-              Un format pensé autour du partage : grandes tables, plats généreux et circulation naturelle entre les invités.
-            </p>
-          </article>
+      <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.96]">
+        Une soirée clé en main, mais jamais standard.
+      </h2>
 
-          <article class="bg-[#ffd86b] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
-            <span class="text-4xl">🎶</span>
-            <h3 class="serif text-2xl font-black mt-4">Musique & ambiance</h3>
-            <p class="mt-3 text-[#5d3922] leading-relaxed">
-              DJ, ambiance sonore, moments forts et rythme de soirée adaptés au public et au type d’événement.
-            </p>
-          </article>
+      <p class="mt-6 text-lg leading-relaxed text-[#5d3922]">
+        La formule se construit selon votre objectif, votre budget, votre lieu, le nombre d’invités et l’ambiance souhaitée.
+      </p>
 
-          <article class="bg-[#d9472f] text-white rounded-[2rem] p-7 ket-shadow">
-            <span class="text-4xl">✨</span>
-            <h3 class="serif text-2xl font-black mt-4">Animations</h3>
-            <p class="mt-3 text-white/90 leading-relaxed">
-              Des petites interactions pensées pour créer du lien sans forcer l’ambiance.
-            </p>
-          </article>
+    </div>
 
-          <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
-            <span class="text-4xl">📍</span>
-            <h3 class="serif text-2xl font-black mt-4">Lieu & mise en scène</h3>
-            <p class="mt-3 text-[#5d3922] leading-relaxed">
-              Au Cowor-Cœur ou dans un autre lieu, l’objectif reste le même : créer une atmosphère qui marque les esprits.
-            </p>
-          </article>
+    <!-- CARTES -->
 
-        </div>
+    <div class="grid sm:grid-cols-2 gap-5">
 
-      </div>
-    </section>
+      <!-- CARTE 1 -->
 
-    <!-- CONTACT -->
+      <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
 
-    <section id="contact" class="px-5 md:px-10 py-20">
-      <div class="max-w-5xl mx-auto rounded-[3rem] bg-[#d9472f] text-white p-8 md:p-14 text-center ket-shadow">
+        <span class="text-4xl">🍽️</span>
 
-        <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
-          Demande de privatisation
+        <h3 class="serif text-2xl font-black mt-4">
+          Repas & tablée
+        </h3>
+
+        <p class="mt-3 text-[#5d3922] leading-relaxed">
+          Un format pensé autour du partage : grandes tables, plats généreux et circulation naturelle entre les invités.
         </p>
 
-        <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.05em] leading-[0.92]">
-          Vous voulez créer votre propre FranKET ?
-        </h2>
+      </article>
 
-        <p class="mt-7 text-lg md:text-xl leading-relaxed text-white/90 max-w-3xl mx-auto">
-          Écrivez-nous avec le type d’événement, le nombre de personnes, la période souhaitée et l’ambiance que vous imaginez. Nous reviendrons vers vous pour construire une proposition adaptée.
+      <!-- CARTE 2 -->
+
+      <article class="bg-[#271b13] text-[#fff3dc] rounded-[2rem] p-7 ket-shadow">
+
+        <span class="text-4xl">🎶</span>
+
+        <h3 class="serif text-2xl font-black mt-4">
+          Musique & ambiance
+        </h3>
+
+        <p class="mt-3 text-[#fff3dc]/85 leading-relaxed">
+          DJ, ambiance sonore, moments forts et rythme de soirée adaptés au public et au type d’événement.
         </p>
 
-        <div class="mt-9 flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="mailto:hello@labonnefranket.be?subject=Demande%20de%20privatisation%20La%20Bonne%20FranKET"
-             class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition">
-            Envoyer une demande
-          </a>
+      </article>
 
-          <a href="index.html"
-             class="rounded-full border-2 border-white text-white px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white hover:text-[#d9472f] transition">
-            Retour à l’accueil
-          </a>
+      <!-- CARTE 3 -->
+
+      <article class="bg-[#d9472f] text-white rounded-[2rem] p-7 ket-shadow">
+
+        <span class="text-4xl">✨</span>
+
+        <h3 class="serif text-2xl font-black mt-4">
+          Animations
+        </h3>
+
+        <p class="mt-3 text-white/90 leading-relaxed">
+          Des petites interactions pensées pour créer du lien sans forcer l’ambiance.
+        </p>
+
+      </article>
+
+      <!-- CARTE 4 -->
+
+      <article class="bg-[#fff3dc] text-[#271b13] rounded-[2rem] p-7 ket-shadow">
+
+        <span class="text-4xl">📍</span>
+
+        <h3 class="serif text-2xl font-black mt-4">
+          Lieu & mise en scène
+        </h3>
+
+        <p class="mt-3 text-[#5d3922] leading-relaxed">
+          Au Cowor-Cœur ou dans un autre lieu, l’objectif reste le même : créer une atmosphère qui marque les esprits.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+
+<section id="contact" class="py-20 bg-[#271b13] text-[#fff3dc]">
+
+  <div class="px-5 md:px-10">
+    <div class="max-w-4xl mx-auto  text-center">
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <div class="leading-none text-left">
+          <p class="text-[34px] md:text-[42px] text-[#ffd86b] font-normal relative top-1"
+             style="font-family: 'Shadows Into Light', cursive;">
+            La bonne
+          </p>
+          <p class="text-[38px] md:text-[52px] font-black tracking-[-0.06em] text-[#d9472f]"
+             style="font-family: 'Inter', sans-serif;">
+            FRANKET
+          </p>
+          <p class="text-[13px] md:text-[18px] uppercase tracking-[0.24em] text-[#fff3dc] mt-1">
+            Tablées festives
+          </p>
+          <img src="images/logo-amis.png"
+               alt="Logo amis"
+               class="w-28 md:w-36 mx-auto mt-1 object-contain">
         </div>
-
       </div>
-    </section>
+
+      <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
+        Demande de privatisation
+      </p>
+
+      <h2 class="mt-3 text-4xl md:text-7xl font-black tracking-[-0.05em] leading-[.92]">
+        Vous voulez créer votre propre FranKET ?
+      </h2>
+
+      <p class="mt-7 text-lg md:text-xl leading-relaxed text-[#fff3dc]/85 max-w-3xl mx-auto">
+        Écrivez-nous avec le type d’événement, le nombre de personnes, la période souhaitée et l’ambiance que vous imaginez. Nous reviendrons vers vous pour construire une proposition adaptée.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+
+        <a href="mailto:hello@labonnefranket.be?subject=Demande%20de%20privatisation%20La%20Bonne%20FranKET"
+           class="rounded-full bg-[#ffd86b] text-[#271b13] px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white transition">
+          Envoyer une demande
+        </a>
+
+        <a href="index.html"
+           class="rounded-full border-2 border-white text-white px-8 py-5 font-extrabold uppercase tracking-[0.14em] hover:bg-white hover:text-[#d9472f] transition">
+          Retour à l’accueil
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 
   </main>
 
@@ -343,6 +454,35 @@
       <p>Imaginé en Belgique, avec faim, bonne humeur & much love ❤️</p>
     </div>
   </footer>
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
 
+  if (menuToggle && mobileMenu) {
+    let lastScrollY = window.scrollY;
+
+    menuToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      mobileMenu.classList.toggle("hidden");
+      lastScrollY = window.scrollY;
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+
+    window.addEventListener("scroll", () => {
+      const currentScrollY = window.scrollY;
+
+      if (Math.abs(currentScrollY - lastScrollY) > 20) {
+        mobileMenu.classList.add("hidden");
+      }
+
+      lastScrollY = currentScrollY;
+    });
+  }
+</script>
 </body>
 </html>

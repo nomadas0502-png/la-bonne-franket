@@ -45,173 +45,151 @@
 
   <div class="grain"></div>
 
-  <header class="relative z-10 px-5 md:px-10 py-5">
-    <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
+  <header class="sticky top-0 z-50 px-5 md:px-10 py-5 backdrop-blur-md bg-[#fff7e8]/90">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
 
-      <a href="index.html" class="flex items-center gap-3 sm:gap-4 shrink-0">
-        <div class="leading-none block">
-          <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
-             style="font-family: 'Shadows Into Light', cursive;">
-            La bonne
-          </p>
+    <a href="index.html" class="flex items-center gap-3 sm:gap-4 shrink-0">
+      <div class="leading-none block">
+        <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
+           style="font-family: 'Shadows Into Light', cursive;">
+          La bonne
+        </p>
 
-          <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]"
-             style="font-family: 'Inter', sans-serif;">
-            FRANKET
-          </p>
+        <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]">
+          FRANKET
+        </p>
 
-          <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
-            Tablées festives
-          </p>
-        </div>
-      </a>
-
-      <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
-        <a href="index.html#concept" class="hover:text-[#d9472f] transition">Concept</a>
-        <a href="index.html#experience" class="hover:text-[#d9472f] transition">Expérience</a>
-        <a href="editions.html" class="text-[#d9472f]">Éditions</a>
-        <a href="privatisation.html" class="hover:text-[#d9472f] transition">Privatisation</a>
-        <a href="index.html#contact" class="hover:text-[#d9472f] transition">Contact</a>
+        <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
+          Tablées festives
+        </p>
       </div>
+    </a>
 
+    <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
+  <a href="index.html" class="hover:text-[#d9472f] transition">Accueil</a>
+  <a href="index.html#concept" class="hover:text-[#d9472f] transition">Concept</a>
+  <a href="index.html#experience" class="hover:text-[#d9472f] transition">Expérience</a>
+  <a href="editions.html" class="text-[#d9472f]">Éditions</a>
+  <a href="privatisation.html" class="hover:text-[#d9472f] transition">Privatisation</a>
+  <a href="index.html#contact" class="hover:text-[#d9472f] transition">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-3">
       <a href="index.html#contact"
-         class="rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">
-        Réserver
+         class="hidden sm:inline-flex rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">
+        Me prévenir
       </a>
 
-    </nav>
-  </header>
+      <button id="menu-toggle"
+        class="md:hidden rounded-full bg-[#d9472f] text-white w-12 h-12 flex items-center justify-center text-xl font-black ket-shadow"
+        aria-label="Ouvrir le menu">
+        ☰
+      </button>
+    </div>
+
+  </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-4 rounded-[2rem] bg-[#fff3dc]/95 backdrop-blur border border-[#e6cda4] p-5 ket-shadow">
+    <div class="flex flex-col divide-y divide-[#e6cda4] text-sm font-extrabold uppercase tracking-[0.16em] text-[#271b13]">
+<a href="index.html" class="py-4 hover:text-[#d9472f] transition">Accueil</a>
+<a href="index.html#concept" class="py-4 hover:text-[#d9472f] transition">Concept</a>
+<a href="index.html#experience" class="py-4 hover:text-[#d9472f] transition">Expérience</a>
+<a href="editions.html" class="py-4 text-[#d9472f]">Éditions</a>
+<a href="privatisation.html" class="py-4 hover:text-[#d9472f] transition">Privatisation</a>
+<a href="index.html#contact" class="py-4 hover:text-[#d9472f] transition">Contact</a>
+    </div>
+
+    <a href="index.html#contact"
+       class="mt-5 flex items-center justify-center rounded-full bg-[#d9472f] text-white px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition">
+      Me prévenir
+    </a>
+  </div>
+</header>
 
   <main class="relative z-10">
 
     <!-- HERO ÉDITIONS -->
 
-<section class="px-5 md:px-10 py-20">
+<section class="py-20 bg-[#271b13] relative overflow-hidden">
 
-  <div class="max-w-7xl mx-auto rounded-[3rem] overflow-hidden bg-[#2b1711] relative">
+  <!-- TEXTURE -->
+  <div class="absolute inset-0 opacity-[0.08]"
+    style="
+    background-image:
+    linear-gradient(45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(-45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #ffffff 75%),
+    linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+    background-size: 28px 28px;
+    background-position: 0 0, 0 14px, 14px -14px, -14px 0px;
+    ">
+  </div>
 
-    <!-- TEXTURE -->
+  <div class="relative z-10 px-5 md:px-10">
 
-    <div class="absolute inset-0 opacity-[0.08]"
-      style="
-      background-image:
-      linear-gradient(45deg, #ffffff 25%, transparent 25%),
-      linear-gradient(-45deg, #ffffff 25%, transparent 25%),
-      linear-gradient(45deg, transparent 75%, #ffffff 75%),
-      linear-gradient(-45deg, transparent 75%, #ffffff 75%);
-      background-size: 28px 28px;
-      background-position: 0 0, 0 14px, 14px -14px, -14px 0px;
-      ">
-    </div>
-
-    <!-- CONTENU -->
-
-    <div class="relative z-10 grid lg:grid-cols-[0.95fr_1.05fr] gap-12 items-center p-8 md:p-14">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-[0.95fr_1.05fr] gap-12 items-center">
 
       <!-- IMAGE -->
-
       <div class="relative">
 
-        <!-- FOND DERRIÈRE PHOTO -->
-
-        <div class="absolute -bottom-5 -right-5 w-full h-full rounded-[2.5rem] bg-[#d9472f]">
-        </div>
-
-        <!-- PHOTO -->
+        <div class="absolute -bottom-5 -right-5 w-full h-full rounded-[2.5rem] bg-[#d9472f]"></div>
 
         <div class="relative rounded-[2.5rem] overflow-hidden border-[6px] border-[#fff3dc] ket-shadow rotate-[-1deg]">
-
           <img
             src="https://images.unsplash.com/photo-1661587781317-3c2c7112d788?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
             alt="Grande tablée conviviale"
             class="w-full h-[340px] md:h-[520px] object-cover"
           >
+        </div>
+
+      </div>
+
+      <!-- TEXTE -->
+      <div>
+
+        <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
+          Les éditions
+        </p>
+
+        <h1 class="mt-3 text-[#fff3dc] text-5xl md:text-7xl font-black tracking-[-0.05em] leading-[0.92]">
+          Chaque FranKET a son ambiance, sa table et son énergie.
+        </h1>
+
+        <p class="mt-8 max-w-2xl text-lg leading-relaxed text-[#fff3dc]/80">
+          Même esprit, mais univers différent à chaque édition : menu, décor, musique, animations et ambiance évoluent selon la saison et le thème.
+        </p>
+
+        <div class="mt-8 grid sm:grid-cols-2 gap-4">
+
+          <div class="bg-[#fff3dc] text-[#271b13] rounded-2xl px-5 py-4">
+            <p class="font-black">Grandes tablées</p>
+            <p class="text-sm text-[#5d3922] mt-1">faites pour mélanger les groupes</p>
+          </div>
+
+          <div class="bg-[#ffd86b] text-[#271b13] rounded-2xl px-5 py-4">
+            <p class="font-black">DJ festif</p>
+            <p class="text-sm text-[#5d3922] mt-1">musique et ambiance qui montent</p>
+          </div>
+
+          <div class="bg-[#d9472f] text-white rounded-2xl px-5 py-4">
+            <p class="font-black">Ambiances uniques</p>
+            <p class="text-sm text-white/80 mt-1">chaque édition a son univers</p>
+          </div>
+
+          <div class="bg-[#5d6b35] text-white rounded-2xl px-5 py-4">
+            <p class="font-black">Expériences festives</p>
+            <p class="text-sm text-white/80 mt-1">des soirées pensées pour créer du lien</p>
+          </div>
 
         </div>
 
       </div>
 
-<!-- TEXTE -->
-
-<div>
-
-  <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">
-    Les éditions
-  </p>
-
-  <h1 class="mt-3 text-[#fff3dc] text-5xl md:text-7xl font-black tracking-[-0.05em] leading-[0.92]">
-    Chaque FranKET a son ambiance, sa table et son énergie.
-  </h1>
-
-  <p class="mt-8 max-w-2xl text-lg leading-relaxed text-[#fff3dc]/80">
-    Même esprit, mais univers différent à chaque édition : menu, décor, musique, animations et ambiance évoluent selon la saison et le thème.
-  </p>
-
-  <!-- PETITS BLOCS -->
-
-  <div class="mt-8 flex flex-wrap gap-4">
-
-    <!-- BLOC 1 -->
-
-    <div class="bg-[#fff3dc] text-[#271b13] rounded-2xl px-5 py-4 min-w-[160px]">
-
-      <p class="font-black">
-        Grandes tablées
-      </p>
-
-      <p class="text-sm text-[#5d3922] mt-1">
-        faites pour mélanger les groupes
-      </p>
-
     </div>
 
-    <!-- BLOC 2 -->
+  </div>
 
-    <div class="bg-[#ffd86b] text-[#271b13] rounded-2xl px-5 py-4 min-w-[160px]">
-
-      <p class="font-black">
-        DJ festif
-      </p>
-
-      <p class="text-sm text-[#5d3922] mt-1">
-        musique et ambiance qui montent
-      </p>
-
-    </div>
-
-    <!-- BLOC 3 -->
-
-    <div class="bg-[#d9472f] text-white rounded-2xl px-5 py-4 min-w-[160px]">
-
-      <p class="font-black">
-        Ambiances uniques
-      </p>
-
-      <p class="text-sm text-white/80 mt-1">
-        chaque édition a son univers
-      </p>
-
-    </div>
-
-    <!-- BLOC 4 -->
-
-    <div class="bg-[#5d6b35] text-white rounded-2xl px-5 py-4 min-w-[160px]">
-
-      <p class="font-black">
-        Expériences festives
-      </p>
-
-      <p class="text-sm text-white/80 mt-1">
-        des soirées pensées pour créer du lien
-      </p>
-
-        </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </section>
-
+</section>
 <!-- PREMIÈRE ÉDITION -->
 
 <section class="px-5 md:px-10 py-20 bg-[#fff3dc]">
@@ -223,26 +201,25 @@
         Première édition
       </p>
 
-    <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.96]">
-        <span class="text-[#5d3922]">La FranKET</span>
-        <span class="text-[#5d3922]">Chantante</span>
+      <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.96]">
+        <span class="text-[#5d6b35]">La FranKET</span>
+        <span class="text-[#d9472f]">Chantante</span>
         ouvre la première tablée.
-    </h2>
+      </h2>
 
       <p class="mt-6 text-lg leading-relaxed text-[#52331f]">
-        Une grande soirée autour de longues tablées, avec un piano pour accompagner les chansons, des chansonniers sur chaque table, des animations collectives et un DJ festif pour finir la soirée en dansant.
+        Une grande soirée où l’on mange, trinque et chante ensemble autour de chansons que tout le monde connaît.
+      </p>
+
+      <p class="mt-5 text-lg leading-relaxed text-[#52331f]">
+        Des chansonniers sur chaque table, des refrains repris en groupe, des animations collectives et un DJ festif pour prolonger la soirée jusqu’au bout de la nuit.
       </p>
 
       <div class="mt-8 flex flex-col sm:flex-row gap-3">
         <a href="index.html#contact"
            class="rounded-full bg-[#d9472f] text-white px-6 py-4 text-center font-extrabold uppercase tracking-[0.12em] hover:bg-[#6e1f1f] transition ket-shadow">
-          Être prévenu
-        </a>
-
-        <a href="#toutes-les-editions"
-           class="rounded-full border-2 border-[#271b13] text-[#271b13] px-6 py-4 text-center font-extrabold uppercase tracking-[0.12em] hover:bg-[#ffd86b] transition">
-          Voir les éditions
-        </a>
+          Être prévenu·e
+        </a>     
       </div>
     </div>
 
@@ -250,26 +227,29 @@
     <div class="grid sm:grid-cols-2 gap-5">
 
       <article class="bg-[#271b13] text-[#fff3dc] rounded-[2rem] p-7 ket-shadow">
-        <span class="text-4xl">🎹</span>
-        <h3 class="serif text-2xl font-black mt-4">Piano & chansons</h3>
-        <p class="mt-3 text-[#fff3dc]/85 leading-relaxed">
-          Un piano accompagne les grands classiques et les refrains que tout le monde connaît.
-        </p>
-      </article>
+        <span class="text-4xl">🎶</span>
+        <h3 class="serif text-2xl font-black mt-4">
+          DJ & chansons collectives</h3>
+         <p class="mt-3 text-[#fff3dc]/85 leading-relaxed">
+          Le DJ rythme la soirée, lance les chansons au bon moment et fait chanter toute la salle autour des grands refrains connus.
+          </p>
+        </article>
 
       <article class="bg-[#ffd86b]/80 rounded-[2rem] p-7 ket-shadow border border-[#e0ad38]">
         <span class="text-4xl">📖</span>
         <h3 class="serif text-2xl font-black mt-4">Chansonniers à table</h3>
         <p class="mt-3 text-[#5d3922] leading-relaxed">
-          Des chansonniers sont déposés sur chaque table pour chanter ensemble sans se prendre au sérieux.
+          Des chansonniers sont déposés sur chaque table pour chanter, rire et créer des souvenirs ensemble.
         </p>
       </article>
 
       <article class="bg-[#5d6b35] text-white rounded-[2rem] p-7 ket-shadow">
         <span class="text-4xl">🪩</span>
-        <h3 class="serif text-2xl font-black mt-4">DJ festif</h3>
+
+        <h3 class="serif text-2xl font-black mt-4">
+        Ambiance jusqu’au bout de la nuit</h3>
         <p class="mt-3 text-white/90 leading-relaxed">
-          Après les chansons, le DJ prend le relais pour faire monter l’ambiance jusqu’au bout de la nuit.
+        Après les chansons collectives, le DJ fait monter l’énergie avec une sélection festive pensée pour danser et prolonger la soirée ensemble.
         </p>
       </article>
 
@@ -277,9 +257,10 @@
         <span class="text-4xl">⛪</span>
         <h3 class="serif text-2xl font-black mt-4">Le Cowor-Cœur</h3>
         <p class="mt-3 text-[#5d3922] leading-relaxed">
-          Une première édition dans une église désacralisée, un lieu atypique pour une soirée qui sort du cadre.
+          Une première édition dans une église désacralisée, un lieu atypique pensé pour rassembler autrement.
         </p>
       </article>
+
     </div>
   </div>
 </section>
@@ -327,6 +308,35 @@
       <p>Imaginé en Belgique, avec faim, bonne humeur & much love ❤️</p>
     </div>
   </footer>
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
 
+  if (menuToggle && mobileMenu) {
+    let lastScrollY = window.scrollY;
+
+    menuToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      mobileMenu.classList.toggle("hidden");
+      lastScrollY = window.scrollY;
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+
+    window.addEventListener("scroll", () => {
+      const currentScrollY = window.scrollY;
+
+      if (Math.abs(currentScrollY - lastScrollY) > 20) {
+        mobileMenu.classList.add("hidden");
+      }
+
+      lastScrollY = currentScrollY;
+    });
+  }
+</script>
 </body>
 </html>

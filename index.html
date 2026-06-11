@@ -78,44 +78,63 @@
 <body class="selection:bg-[#d9472f] selection:text-white">
   <div class="grain"></div>
 
-  <header class="relative z-10 px-5 md:px-10 py-5">
-    <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
-      <a href="#top" class="flex items-center gap-3 sm:gap-4 shrink-0">
+  <header class="sticky top-0 relative z-50 px-5 md:px-10 py-5 backdrop-blur-md bg-[#fff7e8]/90">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between gap-5">
 
-  <div class="leading-none block">
+    <a href="#top" class="flex items-center gap-3 sm:gap-4 shrink-0">
+      <div class="leading-none block">
+        <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
+           style="font-family: 'Shadows Into Light', cursive;">
+          La bonne
+        </p>
 
-    <p class="text-[28px] sm:text-[38px] text-[#b5121b] font-normal relative top-1"
-       style="font-family: 'Shadows Into Light', cursive;">
-      La bonne
-    </p>
+        <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]"
+           style="font-family: 'Inter', sans-serif;">
+          FRANKET
+        </p>
 
-    <p class="text-[28px] sm:text-[38px] font-black tracking-[-0.06em] text-[#d9472f]"
-       style="font-family: 'Inter', sans-serif;">
-      FRANKET
-    </p>
-
-    <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
-      Tablées festives
-    </p>
-
-  </div>  
-
-</a>
-
-
-</a>
-
-      <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
-        <a href="#concept" class="hover:text-[#d9472f]">Concept</a>
-        <a href="#experience" class="hover:text-[#d9472f]">Expérience</a>
-        <a href="editions.html" class="hover:text-[#d9472f]">Éditions</a>
-        <a href="privatisation.html" class="hover:text-[#d9472f] transition">Privatisation</a>
-        <a href="#contact" class="hover:text-[#d9472f]">Contact</a>
+        <p class="text-[10px] sm:text-[14px] uppercase tracking-[0.22em] sm:tracking-[0.24em] text-[#8b4b24] mt-1">
+          Tablées festives
+        </p>
       </div>
+    </a>
 
-      <a href="#contact" class="rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">Réserver</a>
-    </nav>
-  </header>
+    <div class="hidden md:flex items-center gap-7 text-sm font-bold uppercase tracking-[0.16em]">
+      <a href="#concept" class="hover:text-[#d9472f]">Concept</a>
+      <a href="#experience" class="hover:text-[#d9472f]">Expérience</a>
+      <a href="editions.html" class="hover:text-[#d9472f]">Éditions</a>
+      <a href="privatisation.html" class="hover:text-[#d9472f] transition">Privatisation</a>
+      <a href="#contact" class="hover:text-[#d9472f]">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <a href="#contact"
+         class="hidden sm:inline-flex rounded-full bg-[#d9472f] text-white px-5 py-3 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition ket-shadow">
+        Me prévenir
+      </a>
+
+      <button id="menu-toggle"
+        class="md:hidden rounded-full bg-[#d9472f] text-white w-12 h-12 flex items-center justify-center text-xl font-black ket-shadow"
+        aria-label="Ouvrir le menu">  ☰
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-4 rounded-[2rem] bg-[#fff3dc]/95 backdrop-blur border border-[#e6cda4] p-5 ket-shadow">
+  <div class="flex flex-col divide-y divide-[#e6cda4] text-sm font-extrabold uppercase tracking-[0.16em] text-[#271b13]">
+    <a href="#concept" class="py-4 hover:text-[#d9472f] transition">Concept</a>
+    <a href="#experience" class="py-4 hover:text-[#d9472f] transition">Expérience</a>
+    <a href="editions.html" class="py-4 hover:text-[#d9472f] transition">Éditions</a>
+    <a href="privatisation.html" class="py-4 hover:text-[#d9472f] transition">Privatisation</a>
+    <a href="#contact" class="py-4 hover:text-[#d9472f] transition">Contact</a>
+  </div>
+  <a href="#contact"
+     class="mt-5 flex items-center justify-center rounded-full bg-[#d9472f] text-white px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] hover:bg-[#6e1f1f] transition">
+    Me prévenir
+  </a>
+</div>
+  </div>
+</header>
 
   <main id="top" class="relative z-10">
     <section class="px-5 md:px-10 pt-8 md:pt-16 pb-16">
@@ -220,9 +239,6 @@
   <span class="rounded-full bg-[#ffd86b] text-[#271b13] px-4 py-3 text-sm font-bold">
     GÉNÉREUX, mais pas guindé !
   </span>
-
-  
-
 </div>
         </div>
       </div>
@@ -232,7 +248,7 @@
       <div class="max-w-7xl mx-auto">
         <div class="max-w-3xl">
           <p class="text-[#d9472f] font-black uppercase tracking-[0.22em] text-sm">L’expérience</p>
-          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Une soirée qui monte doucement, comme un bon repas de famille.</h2>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[.96]">Une soirée qui monte doucement, comme un bon repas entre amis.</h2>
         </div>
 
         <div class="mt-12 grid md:grid-cols-3 gap-5">
@@ -299,25 +315,19 @@
       <div class="relative">
 
         <div class="absolute -bottom-5 -right-5 w-full h-full rounded-[2.5rem] bg-[#ffd86b]"></div>
-
         <div class="relative rounded-[2.5rem] overflow-hidden border-[6px] border-white ket-shadow">
-
           <img
         src="images/eglise_coworcoeur_frameries_mons_coworkings.jpeg"
         alt="Ambiance festive La Bonne FranKET"
         class="w-full h-[360px] md:h-[520px] object-cover"
           >
-
           <div class="absolute top-6 left-6 bg-[#271b13]/78 backdrop-blur-md text-white px-7 py-5 rounded-[2rem] border border-white/10">
-
   <p class="text-[14px] uppercase tracking-[0.24em] font-extrabold text-white/60">
     Le Cowor-Cœur
   </p>
-
   <p class="mt-1 text-2xl md:text-1xl font-black leading-[0.95]">
     Église désacralisée
   </p>
-
 </div>
           </div>
       </div>
@@ -370,10 +380,7 @@
     <img src="images/logo-amis.png"
      alt="Logo amis"
      class="w-28 md:w-36 mx-auto mt-1 object-contain">
-
   </div>
-
-
 </div>
 
         <p class="text-[#ffd86b] font-black uppercase tracking-[0.22em] text-sm">Bientôt autour de la table</p>
@@ -398,5 +405,35 @@
       <p>Imaginé en Belgique, avec faim, bonne humeur & much love ❤️</p>
     </div>
   </footer>
+  <script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  if (menuToggle && mobileMenu) {
+    let lastScrollY = window.scrollY;
+
+    menuToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      mobileMenu.classList.toggle("hidden");
+      lastScrollY = window.scrollY;
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+
+    window.addEventListener("scroll", () => {
+      const currentScrollY = window.scrollY;
+
+      if (Math.abs(currentScrollY - lastScrollY) > 20) {
+        mobileMenu.classList.add("hidden");
+      }
+
+      lastScrollY = currentScrollY;
+    });
+  }
+</script>
 </body>
 </html>
